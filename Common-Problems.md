@@ -12,4 +12,5 @@ This setting will turn off all highlighting in your floating window which makes 
 
 ### OnTypeFormatting not working as expected 
 
+As seen in the gif below, when you exit insert mode, a new line is being sent from `coc.nvim` to the server, which is incorrect. Metals then assumes you indeed hit enter, are on a new line, and then sends a new pipe. This needs to be fixed in `coc.metals` to work correctly. There is a ticket [here](https://github.com/neoclide/coc.nvim/issues/1363).
 ![On type formatting](https://user-images.githubusercontent.com/13974112/71555876-e2cb6a00-2a30-11ea-8162-b692a0d76992.gif)
