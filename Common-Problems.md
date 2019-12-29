@@ -9,3 +9,7 @@ This has driven me mad, and I haven't found a good solution yet. I've started a 
   "coc.preferences.enableFloatHighlight": false
 ```
 This setting will turn off all highlighting in your floating window which makes the odd highlighting no longer an issue. Still not ideal, but better than the odd highlighting.
+
+### OnTypeFormatting not working as expected 
+
+![On type formatting](https://user-images.githubusercontent.com/13974112/71555876-e2cb6a00-2a30-11ea-8162-b692a0d76992.gif)
