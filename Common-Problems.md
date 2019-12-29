@@ -1,7 +1,7 @@
 My aim is for this space to be a place where common problems can be logged specifically related to `coc-metals`. If you're a vim user, you know that at times configuration may clash and small issues can drive one mad. Here is a list of issues that I've come across that might save you a headache.
 
 ### Odd highlighting in floating windows
-[Odd highlighting in floating windows](https://i.imgur.com/JUtdTgl.png)
+![Odd highlighting in floating windows](https://i.imgur.com/JUtdTgl.png)
 
 This has driven me mad, and I haven't found a good solution yet. I've started a conversation about it in [neovim](https://github.com/neovim/neovim/issues/11585) and it seems to be some highlighting group that is being added by `coc.nvim`. There was also a conversation had in multiple places there, one can be found [here](https://github.com/neoclide/coc.nvim/issues/1248) saying that it needs to be the theme that implements the color group. However, it seems that no one is able to figure out what the color group is. Currently, I see two ways to get around this until it's figured out. You can either use Vim instead of Neovim, or you can set the following setting in `:CocConfig`
 
