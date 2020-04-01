@@ -38,7 +38,7 @@ This could be causing `coc.nvim` to recognize a different directory as your root
 
 In the current coc integration of airline, the coc status is shown in the middle of your statusline, but it's bolded, and looks just like the display of your file name. I personally don't like this as I'd rather it be a bit more subtle, and blend better with the theme. Here is what the default looks like:
 
-[Default Statusline](https://i.imgur.com/mdoh4a2.png)
+![Default Statusline](https://i.imgur.com/mdoh4a2.png)
 
 However, I personally use the following to give me a more subtle status.
 
@@ -50,4 +50,4 @@ However, I personally use the following to give me a more subtle status.
 ```
 This will result in the following:
 
-[Subtle Statusline](https://i.imgur.com/eZxxqk2.png)
+![Subtle Statusline](https://i.imgur.com/eZxxqk2.png)
