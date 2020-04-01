@@ -33,3 +33,21 @@ Take a look at the [Using workspaceFolders section of the coc.nvim wiki](https:/
 "coc.preferences.rootPatterns" settings, which default to [".vim", ".git", ".hg", ".projections.json"]
 ```
 This could be causing `coc.nvim` to recognize a different directory as your root than what you desire.
+
+## I don't like the way airline displays the coc status.
+
+In the current coc integration of airline, the coc status is shown in the middle of your statusline, but it's bolded, and looks just like the display of your file name. I personally don't like this as I'd rather it be a bit more subtle, and blend better with the theme. Here is what the default looks like:
+
+[Default Statusline](https://i.imgur.com/mdoh4a2.png)
+
+However, I personally use the following to give me a more subtle status.
+
+```vim
+  function! CocMinimalStatus() abort
+    return get(g:, 'coc_status', '')
+  endfunction
+  let g:airline_section_c = '%t %#LineNr#%{CocMinimalStatus()}'
+```
+This will result in the following:
+
+[Subtle Statusline](https://i.imgur.com/eZxxqk2.png)
